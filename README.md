@@ -1,6 +1,6 @@
 # Pearl Hop: iPhone app
 
-The game is in `src/game.html`. Brand files (BOTG Games logos and icon concepts) are in `brand/`. `npm run build` turns it into the app's web files (`www/`), and Capacitor wraps those as a real iPhone app (`ios/`).
+The game is in `src/game.html` (this is now the master copy of the game; the iPhone-only parts such as real ads, saving and vibration live in `src/native.js`). Brand files (BOTG Games logos and icon concepts) are in `brand/`. `npm run build` turns it into the app's web files (`www/`), and Capacitor wraps those as a real iPhone app (`ios/`).
 
 ## One-time Mac setup
 1. Install **Xcode** from the Mac App Store. Open it once and let it install its extra parts.
